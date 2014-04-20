@@ -4,5 +4,5 @@
 
 
 * [前移民时代](preImmigration.md)
-* [星际移民中心](interImm.md)
+* [星际移民局/星际移民中心](interImm.md)
 * [生孩子](babies.md)
