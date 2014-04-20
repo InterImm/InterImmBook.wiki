@@ -3,5 +3,5 @@
 这是星际移民之书的科技部分。这一部分讲述了星际移民的相关科技。
 
 
-    * [飞船科技](spaceship.md)
-    * [行星际运输](transorbital.md)
+* [飞船科技](spaceship.md)
+* [行星际运输](transorbital.md)
