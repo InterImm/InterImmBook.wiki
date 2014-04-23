@@ -14,7 +14,7 @@
 
 **目录**：
 
-* [科技](tech.md)
+* [科技](tech)
     * [飞船科技](spaceship.md)
     * [行星际运输](transorbital.md)
     * [恒星际运输](interstellarTrans.md)
