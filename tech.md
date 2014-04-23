@@ -5,3 +5,4 @@
 
 * [飞船科技](spaceship.md)
 * [行星际运输](transorbital.md)
+* [恒星际运输](interstellerTrans.md)
