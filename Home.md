@@ -17,7 +17,7 @@
 * [科技](tech.md)
     * [飞船科技](spaceship.md)
     * [行星际运输](transorbital.md)
-    * [恒星际运输](interstellerTrans.md)
+    * [恒星际运输](interstellarTrans.md)
 * [历史](history.md)
     * [前移民时代](preImmigration.md)
     * [星际移民局/星际移民中心](interImm.md)
