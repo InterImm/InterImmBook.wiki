@@ -1,1 +1,1 @@
-现任编辑队伍：@OctoKitty @SpaceXploration & [SpaceXploration | 本书的在线版：[星际移民之书](http://interimm.github.io/InterImmBook/) | 本内容由 [InterImm](http://interimm.github.io/) 与您共同创作
+现任编辑队伍：[@OctoKitty](https://github.com/emptymalei) & [@SpaceXploration](https://github.com/SpaceXploration) | 本书的在线版：[星际移民之书](http://interimm.github.io/InterImmBook/) | 本内容由 [InterImm](http://interimm.github.io/) 与您共同创作
