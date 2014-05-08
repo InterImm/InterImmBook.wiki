@@ -1,0 +1,1 @@
+现任编辑队伍：@InterImm/editors | 本书的在线版：[星际移民之书](http://interimm.github.io/InterImmBook/) | 本内容由 [InterImm](http://interimm.github.io/) 与您共同创作
