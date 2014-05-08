@@ -20,6 +20,7 @@
     * [恒星际运输](interstellarTrans.md)
 * [历史](history.md)
     * [前移民时代](preImmigration.md)
+    * [火星编年史](chronicle.md)
     * [星际移民局/星际移民中心](interImm.md)
     * [生孩子](babies.md)
 
