@@ -20,9 +20,12 @@
     * [恒星际运输](interstellarTrans.md)
 * [历史](history.md)
     * [火星编年史](chronicle.md)
-    * [前移民时代](preImmigration.md)
-    * [星际移民局/星际移民中心](interImm.md)
-    * [生孩子](babies.md)
+    * [首次载人登火](2027-New)
+    * [小行星开发热潮](2030TO2060)
+    * [星际移民局成立](2060TO2070)
+    * [火星基地建设](2070TO2100)
+    * [火星移民热潮](2100TO2120)
+    * [火星城市与火星地球化](2120TO2200)
 * [火星历法](calendar)
 
 
