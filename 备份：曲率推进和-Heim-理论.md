@@ -1,4 +1,55 @@
 
+.. _warpDrive:
+
+曲率飞船
+~~~~~~~~~~~~~~~
+
+
+在恒星际移民的发展阶段大量使用的曲率引擎是 Markov-Alcubierre 引擎，是一种量子的 Alcubierre 引擎。曲率引擎（warp drive）的基本原理是通过弯曲时空来进行高速移动，因为要直接弯曲时空，所以所需要的能量非常大。Markov 在 Alcubierre 引擎基础上使用了量子的内禀对称转动与四维时空的耦合大大降低了能耗。
+
+
+
+
+.. admonition:: 扩展阅读
+   :class: note
+
+   1. 中文维基百科词条： `曲率引擎 <http://zh.wikipedia.org/wiki/%E6%9B%B2%E9%80%9F%E5%BC%95%E6%93%8E#.E6.9B.B2.E9.80.9F.E9.80.9F.E5.BA.A6>`_
+   2. Alcubierre drive, wikipedia 词条： `Alcubierre Drive <http://en.wikipedia.org/wiki/Alcubierre_drive>`_
+
+
+.. _interstellar:
+
+恒星际运输
+------------------
+
+.. index:: Krasnikov Tube
+
+恒星际运输的主要工具是 Krasnikov Tube，是一种时空的扭曲，可以通过管道来进行几乎瞬间的移动。但是管道的建造是需要通过飞船来“铺设”（扭曲时空），所以不想 Markov-Alcubierre 引擎的飞船一样可以飞往任意地方。不过 Krasnikov Tube 的优点是，只需要一次建造，之后多次重复使用，可以运送大量货物而不需要消耗很多能量，所以这种管道成为了恒星际运输的一种主要手段。
+
+.. figure:: https://upload.wikimedia.org/wikipedia/commons/6/62/Krasnikov.PNG
+   :align: center
+
+   Krasnikov
+
+
+
+.. admonition:: 扩展阅读
+   :class: note
+
+   `Wikipedia: Krasnikov Tube <https://en.wikipedia.org/wiki/Krasnikov_tube>`_
+
+
+
+
+
+
+
+
+
+
+
+
+
 .. index:: 曲率推进
 .. index:: Warp Drive
 
